@@ -1,0 +1,326 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar .nav-link {
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #00aaff !important;
+  /* Bright blue */
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 230px;
+  /* fixed rectangle height */
+  overflow: visible;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.custom-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* ensures image fills rectangle nicely */
+  display: block;
+  border-radius: 10px;
+}
+
+.shadow-box {
+  border: 2px solid #e0e0e0;
+  /* light border */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  /* soft shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shadow-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  /* hover effect */
+}
+
+.wrapper {
+  display: flex;
+  overflow-x: auto;
+  gap: 30px;
+  padding: 10px;
+  scroll-behavior: smooth;
+  cursor: grab;
+}
+
+.wrapper:active {
+  cursor: grabbing;
+  /* 👈 shows grabbing cursor while dragging */
+}
+
+.wrapper::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.brand-item {
+  flex: 0 0 auto;
+  width: 300px;
+  /* ✅ Fixed width */
+  height: 200px;
+  /* ✅ Fixed height */
+  object-fit: cover;
+  /* ✅ Keeps image ratio & good clarity */
+  background-color: #fff;
+  /* Optional - helps with logos that have transparency */
+  padding: 5px;
+  /* Optional - breathing space */
+  border-radius: 10px;
+  /* Optional - clean edges */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.arrow-circle {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.arrow-circle:hover {
+  background: steelblue;
+  color: #fff;
+}
+
+/* Make all cards same height */
+.custom-card {
+  width: 20rem;
+  height: 300px;
+  background: #2A4D69;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 9px 15px rgba(0, 0, 0, 0.4);
+  /* darker shadow */
+  border-radius: 10px;
+}
+
+/* Equal image sizing */
+.custom-card.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Center the text at the bottom */
+.custom-card .card-body {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Center all columns */
+.row .col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.star-rating {
+  color: rgb(223, 129, 41);
+  font-size: 2rem;
+}
+
+.rating-distribution {
+  width: 400px;
+}
+
+.rating-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.rating-label {
+  width: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.star {
+  color: gold;
+}
+
+.bar-container1 {
+  flex: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+  position: relative;
+}
+
+.bar1 {
+  height: 100%;
+  background: linear-gradient(to right, #2A4D69 80%, #2A4D69 80%);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s ease;
+}
+
+.bar-container2 {
+  flex: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+  position: relative;
+}
+
+.bar2 {
+  height: 100%;
+  background: linear-gradient(to right, #2A4D69 60%, #fff 100%);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s ease;
+}
+
+.bar-container3 {
+  flex: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+  position: relative;
+}
+
+.bar3 {
+  height: 100%;
+  background: linear-gradient(to right, #2A4D69 40%,  #fff 100%);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s ease;
+}
+
+.bar-container4 {
+  flex: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+  position: relative;
+}
+
+.bar4 {
+  height: 100%;
+  background: linear-gradient(to right, #2A4D69 30%,  #fff 100%);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s ease;
+}
+
+.bar-container5 {
+  flex: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+  position: relative;
+}
+
+.bar5 {
+  height: 100%;
+  background: linear-gradient(to right, #2A4D69 10%,  #fff 100%);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s ease;
+}
+
+.bar-value {
+  width: 60px;
+  text-align: start;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Vertical divider line between bar and value */
+.bar-value::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 0;
+  bottom: 0;
+  width: 0px;
+  background-color: #ccc;
+}
+
+.profile-img {
+  width: 100px;
+  /*  Equal width */
+  height: 100px;
+  /*  Equal height */
+  border-radius: 50%;
+  /*  Makes it a circle */
+  object-fit: cover;
+  /*  Keeps image centered and not stretched */
+  margin-top: 15px;
+  border: 2px solid #ddd;
+  /* Optional nice border */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  /* Optional soft shadow */
+}
+
+.card-body {
+  text-align: center;
+}
+
+
+/* Equal size for payment logos */
+.payment-logo {
+  width: 50px;
+  height: 30px;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 3px;
+}
+
+/* Social icon styles */
+.social-icon {
+  width: 38px;
+  height: 38px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #fff;
+  color: rgb(8, 38, 63);
+  transform: scale(1.1);
+}
+
+.feature-img {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4);
+}
+

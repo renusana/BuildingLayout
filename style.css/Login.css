@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: rgb(234, 239, 243);
+}
+
+.img-fluid {
+    width: 560px;
+    box-shadow: 0 8px 15px rgba(33, 33, 34, 0.3);
+}

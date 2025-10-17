@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Building Construction Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../style.css/Home.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top p-2 fs-5 mb-0 fw-bold" style="background: #2A4D69;">
+        <div class="container d-flex justify-content-evenly align-items-center flex-wrap gap-3">
+            <a class="navbar-brand text-center text-decoration-none" href="#">
+                <figure class="m-0 d-flex flex-column align-items-center">
+                    <img src="../Images/Building Construction brand logo.jpg" class="rounded-circle" alt="BuildMaddi"
+                        width="60" height="60">
+                    <figcaption class="text-white fs-6 fw-bold mt-1">BuildMaddi</figcaption>
+                </figure>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse flex-grow-0" id="navbarNav">
+                <ul class="navbar-nav d-flex gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="Brands.html">Brands</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="Materials.html">Materials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="AIEstimator.html">AI Estimator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="Support.html">Support</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- Search Box -->
+            <form class="d-flex me-3" role="search">
+                <div class="input-group rounded-pill overflow-hidden w-100">
+                    <input class="form-control border-start-0" type="search" placeholder="Search Products"
+                        aria-label="Search">
+                    <span class="input-group-text bg-white border-end-0">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+            </form>
+
+            <!-- Icons on Right -->
+            <div class="d-flex align-items-center gap-3">
+                <a href="Cart.html" class="text-white fs-3">
+                    <i class="bi bi-cart-fill"></i>
+                </a>
+                <a href="Contact.html" class="text-white fs-3">
+                    <i class="bi bi-person-circle"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-2" style="background: #adcae0;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2 d-flex align-items-center gap-2">
+                    <!-- Geo Alt Icon -->
+                    <i class="bi bi-geo-alt-fill text-danger fs-3"></i>
+                    <p class="mb-0 fw-bold">Location</p>
+                </div>
+                <div class="col-md-5">
+                    <div class="input-group rounded" style="max-width: 500px;">
+                        <input type="text" class="form-control border-0" aria-label="Search"
+                            placeholder="Please Enter Your City Name">
+                        <span class="input-group-text border-0 text-white" style="background: #2A4D69;">
+                            Search
+                        </span>
+                    </div>
+                </div>
+                <div class="col-md-2 d-flex align-items-center gap-2">
+                    <i class="bi bi-crosshair2 fs-4"></i>
+                    <p class="mb-0 fw-bold">near me</p>
+                </div>
+                <div class="col-md-2 d-flex align-items-center gap-2">
+                    <a href="OrderTrack.html" class="d-flex align-items-center gap-2 text-decoration-none" style="color: black; font-weight: bold;">
+                        <p class="mb-0 fw-bold">Track Order</p>
+                        <i class="bi bi-truck fs-3"></i>
+                    </a>
+                </div>
+                <div class="col">
+                    <div class="dropdown text-end">
+                        <!-- Three Dots Icon (acts as dropdown toggle) -->
+                        <i class="bi bi-three-dots-vertical fs-4" id="menuIcon" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="cursor: pointer;"></i>
+
+                        <!-- Dropdown Menu -->
+                        <ul class="dropdown-menu" aria-labelledby="menuIcon"
+                            style="border-radius: 10px; padding: 20px; background: #8bb2d1;">
+                            <li><a class="dropdown-item fw-bold" href="#">My Account</a></li>
+                            <li><a class="dropdown-item fw-bold" href="Support.html">Help</a></li>
+                            <li><a class="dropdown-item fw-bold" href="FAQ.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container m-4 px-1 py-3 mx-auto" style="background: radial-gradient(circle, rgb(163, 218, 147) 0%, #288346 100%); 
+            border-radius: 12px;  box-shadow: 0 9px 20px rgba(0, 0, 0, 0.25); /* soft shadow */">
+        <div class="row d-flex align-items-center justify-content-center mx-auto" style="max-width: 1000px;">
+
+            <!-- Left Column (Text) -->
+            <div class="col-md-6 text-white">
+                <h5 class="fw-bold mb-2 text-start">THE IMPORTANCE OF</h5>
+                <h2 class="fw-bold mb-4 text-start">CHOOSING THE RIGHT TMT STEEL BRAND</h2>
+                <h2 class="fw-bold mb-4">FOR YOUR DREAM PROJECT</h2>
+                <p class="text-info fs-5">Building the future, one home at a time!</p>
+                <button type="button" class="btn btn-lg text-white fw-bold border-white rounded-pill"
+                    style="background: radial-gradient(circle, rgb(163, 218, 147) 0%, #288346 100%);">
+                    Learn More
+                </button>
+            </div>
+
+            <!-- Right Column (Image) -->
+            <div class="col-md-5 text-center">
+                <img src="../Images/Iron and steel img.webp" class="img-fluid rounded-circle" alt="Banner image"
+                    width="350">
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <div class="row g-5">
+            <div class="col-md-6">
+                <div class="image-wrapper shadow-box">
+                    <img src="../Images/Sale image.jpg" class="img-fluid custom-img" alt="Sale Offer image">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="image-wrapper shadow-box">
+                    <img src="../Images/No Cost img.jpg" class="img-fluid custom-img" alt="EMI image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Heading Row with Arrow -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold m-0">Brands</h4>
+            <div class="arrow-circle d-flex justify-content-center align-items-center">
+                <i class="bi bi-arrow-right fw-bold"></i>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img src="../Images/Small ambuja logo.webp" class="img-fluid brand-item" alt="Brand 1">
+            <img src="../Images/Centuryply brand.png" class="img-fluid brand-item" alt="Brand 2">
+            <img src="../Images/Asain paints logo.jpg" class="img-fluid brand-item" alt="Brand 3">
+            <img src="../Images/Godrej logo.jpg" class="img-fluid brand-item" alt="Brand 4">
+            <img src="../Images/Havells logo.jpg" class="img-fluid brand-item" alt="Brand 5">
+            <img src="../Images/Greenpanel logo.jpg" class="img-fluid brand-item object-fit-fill" alt="Brand 6">
+        </div>
+    </div>
+
+    <div class="container mb-3">
+        <!--Headings-->
+        <div class="d-flex justify-content-between align-items-center mb-3 mt-3">
+            <h4 class="fw-bold">Materials</h4>
+            <div class="d-flex justify-content-center align-items-center">
+                <a href="Materials.html" class="fw-bold text-decoration-none fs-5" style="color: #2A4D69;">View All</a>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="card custom-card px-3 py-2" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/Cement img.jpeg" class="card-img-top rounded" alt="Cement image">
+                    <div class="card-body  d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Cement
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card custom-card px-3 py-2" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/brick-pile-stock.jpg" class="card-img-top rounded" alt="Bricks image">
+                    <div class="card-body  d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Bricks
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card custom-card px-3 py-2" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/Steel Material.jpg" class="card-img-top rounded" alt="Steel image">
+                    <div class="card-body  d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Steel
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col">
+                <div class="card custom-card px-3 py-2" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/Dulux Paints img.avif" class="card-img-top rounded" alt="Paints image">
+                    <div class="card-body  d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Paints
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card custom-card px-3 py-4" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/Roof Img.jpeg" class="card-img-top rounded" alt="Roofing image">
+                    <div class="card-body  d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Roofing Materials
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card custom-card px-3 py-2" style="width: 20rem; min-height: 200px; background: #2A4D69;">
+                    <img src="../Images/Electrical Supplies.webp" class="card-img-top rounded" alt="Electrical image">
+                    <div class="card-body d-flex align-items-center justify-content-center">
+                        <p class="card-text text-center text-white fs-4 fw-bold">Electrical Supplies
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5 mb-4">
+        <h1 class="fw-bold text-center mb-4" style="color: #2A4D69;">What Client Say</h1>
+    </div>
+    <div class="container-fluid" style="background: #adcae0;">
+        <div class="container">
+            <div class="row">
+                <div class="col mt-4 d-flex justify-content-center align-items-center flex-column">
+                    <div class="d-flex justify-content-center align-items-center flex-column border-1 rounded px-5 py-2 w-40"
+                        style="background-color: aliceblue; border-radius: 10px; box-shadow: 0 9px 15px rgba(0, 0, 0, 0.4);">
+                        <h2 class="fw-bold mb-2" style="color: #2A4D69;">5.0</h2>
+                        <p class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                        <p class="fw-bold">(67.7K Review)</p>
+                    </div>
+
+                    <div class="rating-distribution mt-4">
+                        <div class="rating-bar" data-percentage="100" data-value="1000+">
+                            <div class="rating-label">5 <span class="star">&#9733;</span></div>
+                            <div class="bar-container1">
+                                <div class="bar1"></div>
+                            </div>
+                            <div class="bar-value">1000+</div>
+                        </div>
+                        <div class="rating-bar" data-percentage="90" data-value="99+">
+                            <div class="rating-label">4 <span class="star">&#9733;</span></div>
+                            <div class="bar-container2">
+                                <div class="bar2"></div>
+                            </div>
+                            <div class="bar-value">99+</div>
+                        </div>
+                        <div class="rating-bar" data-percentage="20" data-value="23">
+                            <div class="rating-label">3 <span class="star">&#9733;</span></div>
+                            <div class="bar-container3">
+                                <div class="bar3"></div>
+                            </div>
+                            <div class="bar-value">23</div>
+                        </div>
+                        <div class="rating-bar" data-percentage="15" data-value="15">
+                            <div class="rating-label">2 <span class="star">&#9733;</span></div>
+                            <div class="bar-container4">
+                                <div class="bar4"></div>
+                            </div>
+                            <div class="bar-value">15</div>
+                        </div>
+                        <div class="rating-bar" data-percentage="5" data-value="3">
+                            <div class="rating-label">1 <span class="star">&#9733;</span></div>
+                            <div class="bar-container5">
+                                <div class="bar5"></div>
+                            </div>
+                            <div class="bar-value">3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col mt-4 mb-4">
+                    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <div class="card d-flex justify-content-center align-items-center flex-column p-3"
+                                    style="width: 20rem;">
+                                    <img src="../Images/review 1.jpg" class="profile-img" alt="Man image">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold text-center">John</h5>
+                                        <p class="card-text text-center">
+                                            Portals like Buildmaddi Which I am using are being used by many more people
+                                            like me.
+                                            This has helped us to get all construction needs under one roof.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="card d-flex justify-content-center align-items-center flex-column p-3"
+                                    style="width: 20rem;">
+                                    <img src="../Images/review 2.jpg" class="profile-img" alt="Man image">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold text-center">Micheal</h5>
+                                        <p class="card-text text-center">
+                                            Portals like Buildmaddi Which I am using are being used by many more people
+                                            like me.
+                                            This has helped us to get all construction needs under one roof.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="card d-flex justify-content-center align-items-center flex-column p-3"
+                                    style="width: 20rem;">
+                                    <img src="../Images/review 3.jpg" class="profile-img" alt="Man image">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold text-center">Robert</h5>
+                                        <p class="card-text text-center">
+                                            Portals like Buildmaddi Which I am using are being used by many more people
+                                            like me.
+                                            This has helped us to get all construction needs under one roof.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4 mb-4">
+        <div class="row">
+            <div class="col">
+                <img src="../Images/Product Complete icons.jpg" class="img-fluid feature-img" alt="icon image"
+                    width="300">
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h3 class="fw-bold">Complete Products</h3>
+                    <p class="fs-4">2,00,000+ products from 12,000+ Brands</p>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-1">
+            <div class="col">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h3 class="fw-bold">100% SECURE PAYMENTS</h3>
+                    <p class="fs-4">Movig your card details to a much more</p>
+                </div>
+            </div>
+            <div class="col">
+                <img src="../Images/Secure pay icons.png" class="img-fluid feature-img" alt="icon image" width="300">
+            </div>
+        </div>
+        <div class="row mt-1">
+            <div class="col">
+                <img src="../Images/Receiving order.jpg" class="img-fluid feature-img" alt="icon image" width="300">
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h3 class="fw-bold">Return within 7days,</h3>
+                    <p class="fs-4">receiving your order</p>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-1">
+            <div class="col">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h3 class="fw-bold">100% ORIGINAL</h3>
+                    <p class="fs-4">Gurantee for all products</p>
+                </div>
+            </div>
+            <div class="col">
+                <img src="../Images/Original black icons.jpg" class="img-fluid feature-img" alt="icon image"
+                    width="300">
+            </div>
+        </div>
+        <div class="row mt-1">
+            <div class="col">
+                <img src="../Images/Buyer Safe Img.jpg" class="img-fluid feature-img" alt="icon image" width="300">
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h3 class="fw-bold">Buyer Protection</h3>
+                    <p class="fs-4 text-center">Committed to buyer interest to provide a smooth shopping experience.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid mt-5" style="background-color: rgb(8, 38, 63);">
+        <div class="container">
+            <footer class="py-4">
+
+                <!-- Top Section -->
+                <div class="row text-white">
+                    <div class="col-md-3 mt-4 text-center">
+                        <figure class="d-flex flex-column align-items-center justify-content-center mb-4">
+                            <img src="../Images/Building Construction brand logo.jpg" class="rounded-circle"
+                                alt="BuildMaddi" width="60" height="60">
+                            <figcaption class="text-white fs-6 fw-bold mt-1">BuildMaddi</figcaption>
+                        </figure>
+                        <p class="fw-bold mb-1">Gardens Lane, Hi-Tech City,</p>
+                        <p class="fw-bold">Madhapur, Hyderabad-500081</p>
+                    </div>
+
+                    <div class="col-md-3 mt-5">
+                        <h4 class="fw-bold mb-4">Information</h4>
+                        <p><a href="Brands.html" class="text-decoration-none text-white">Brands</a></p>
+                        <p><a href="Materials.html" class="text-decoration-none text-white">Materials</a></p>
+                        <p><a href="AIEstimator.html" class="text-decoration-none text-white">AI Estimator</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-5">
+                        <h4 class="fw-bold mb-4">Policy</h4>
+                        <p>Privacy Policy</p>
+                        <p>Shipping Policy</p>
+                        <p>Terms & Conditions</p>
+                        <p><a href="FAQ.html" class="text-decoration-none text-white">FAQ</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-5">
+                        <h4 class="fw-bold mb-3">My Account</h4>
+                        <a href="MyOrder.html" class="text-decoration-none text-white">
+                            <p>My Orders</p>
+                        </a>
+                        <a href="OrderTrack.html" class="text-decoration-none text-white">
+                            <p class="mb-3">Order Tracking</p>
+                        </a>
+                        <h4 class="fw-bold mb-3">Contact With Us</h4>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-telephone-fill text-white fs-5 me-2"></i>
+                            <p class="mb-0">+91 9876543204</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-envelope-fill fs-5 me-2"></i>
+                            <p class="mb-0">Info@BuildMaadi.in</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <div class="container-fluid mt-1 p-2" style="background-color: rgb(8, 38, 63);">
+        <div class="container">
+            <footer>
+                <!-- Bottom Section -->
+                <div class="row text-white align-items-center">
+                    <!-- Payment -->
+                    <div class="col-md-6 d-flex align-items-start justify-content-center flex-column mb-3 mb-md-0">
+                        <h5 class="fw-bold me-3 mb-1 text-start">Payment</h5>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <img src="../Images/G pay logo.png" class="payment-logo" alt="GPay">
+                            <img src="../Images/Master Card logo.jpg" class="payment-logo" alt="MasterCard">
+                            <img src="../Images/Pay Pal logo.jpg" class="payment-logo" alt="PayPal">
+                            <img src="../Images/One pay logo.png" class="payment-logo" alt="OnePay">
+                            <img src="../Images/Union Pay logo.png" class="payment-logo" alt="UnionPay">
+                            <img src="../Images/Visa logo.webp" class="payment-logo" alt="Visa">
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div
+                        class="col-md-6 d-flex flex-column flex-md-row align-items-center justify-content-center justify-content-md-end">
+                        <h5 class="fw-bold mb-2 mb-md-0 me-md-3">Follow Us On</h5>
+                        <div class="d-flex gap-3">
+                            <div class="social-icon"><i class="bi bi-facebook"></i></div>
+                            <div class="social-icon"><i class="bi bi-instagram"></i></div>
+                            <div class="social-icon"><i class="bi bi-twitter-x"></i></div>
+                            <div class="social-icon"><i class="bi bi-youtube"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        const slider = document.querySelector('.wrapper');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        slider.addEventListener('mousedown', (e) => {
+            isDown = true;
+            slider.classList.add('active');
+            startX = e.pageX - slider.offsetLeft;
+            scrollLeft = slider.scrollLeft;
+        });
+
+        slider.addEventListener('mouseleave', () => {
+            isDown = false;
+            slider.classList.remove('active');
+        });
+
+        slider.addEventListener('mouseup', () => {
+            isDown = false;
+            slider.classList.remove('active');
+        });
+
+        slider.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - slider.offsetLeft;
+            const walk = (x - startX) * 1.2; // scroll speed multiplier
+            slider.scrollLeft = scrollLeft - walk;
+        });
+    </script>
+    <script src="script.js">
+        document.addEventListener("DOMContentLoaded", () => {
+            const ratingBars = document.querySelectorAll(".rating-bar");
+
+            ratingBars.forEach(bar => {
+                const percentage = bar.getAttribute("data-percentage");
+                const value = bar.getAttribute("data-value");
+
+                // Set the bar width
+                const fillBar = bar.querySelector(".bar");
+                fillBar.style.width = percentage + "%";
+
+                // Set the value text
+                const valueEl = bar.querySelector(".bar-value");
+                valueEl.textContent = value;
+            });
+        });
+    </script>
+</body>
+
+</html>

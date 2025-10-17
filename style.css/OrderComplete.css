@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #00aaff !important;
+    /* Bright blue */
+}
+
+.col-divider {
+    border-right: 1px solid white;
+    /* vertical white line */
+}
+
+.product-img {
+    margin-right: 20px;
+    /* Adjust the space between image and text */
+}
+
+/* Remove border for the last column */
+.col-divider:last-child {
+    border-right: none;
+}
+
+/* Optional: add some padding inside columns so text doesn't touch the border */
+.col-divider .text-center {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+/* Equal size for payment logos */
+.payment-logo {
+    width: 50px;
+    height: 30px;
+    object-fit: contain;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 3px;
+}
+
+/* Social icon styles */
+.social-icon {
+    width: 38px;
+    height: 38px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #fff;
+    color: rgb(8, 38, 63);
+    transform: scale(1.1);
+}
